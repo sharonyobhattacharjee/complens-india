@@ -1,0 +1,44 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+frontend/dist/
+backend/data/raw/*.csv
+backend/data/processed/
+backend/artifacts/*.joblib
+backend/artifacts/*.cbm
+backend/artifacts/*.json
+!backend/data/raw/.gitkeep
+!backend/artifacts/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+*.log
+
+# Dataset files (respect dataset licensing)
+backend/data/raw/
+backend/data/processed/
+
+# Trained model artifacts
+backend/artifacts/*.joblib
